@@ -100,6 +100,16 @@
     .case .sous{margin-top:.3svh;font-size:clamp(9px, min(1.3svh, 2.6vw), 12px);color:#bdbdbd}
     .badge{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#fff;color:#000;font-size:7px;font-weight:700;letter-spacing:.03em;padding:3px 5px;border-radius:999px;white-space:nowrap;max-width:calc(100% + 4px)}
     .note{margin-top:1svh;font-size:clamp(9px, min(1.4svh, 2.8vw), 13px);letter-spacing:.08em;color:#d0d0d0}
+
+    .bilan{width:100%;min-height:clamp(48px, 7svh, 70px);background:#fff;color:#000;border-radius:999px;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center}
+    .bilan b{font-size:clamp(12px, min(2.1svh, 4vw), 20px);letter-spacing:.1em}
+    .bilan small{font-size:clamp(9px, min(1.4svh, 2.8vw), 13px);letter-spacing:.06em;margin-top:2px}
+    .bilan:hover,.bilan:focus{background:#d9d9d9;outline:none}
+    .contacts{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .contact{min-height:clamp(42px, 6.4svh, 64px);border:1px solid #fff;border-radius:12px;color:#fff;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:clamp(8px, min(1.3svh, 2.5vw), 12px);font-weight:700;letter-spacing:.1em}
+    .contact svg{width:clamp(15px, 2.4svh, 22px);height:auto}
+    .contact:hover,.contact:focus{background:#fff;color:#000;outline:none}
+    .contact:hover svg,.contact:focus svg{stroke:#000}
   </style>
 </head>
 <body>
@@ -153,12 +163,13 @@
     </section>
 
     <section class="actions" aria-label="Contact">
-      <a class="btn" href="tel:+33687612469" aria-label="Appeler Hugo au +33 6 87 61 24 69">
-        <span class="circle">☎</span><span>APPELER HUGO</span><span class="arrow">›</span>
-      </a>
-      <a class="btn" href="mailto:hscoach78@gmail.com" aria-label="Envoyer un e-mail à Hugo">
-        <span class="circle">✉</span><span>ENVOYER UN E-MAIL</span><span class="arrow">›</span>
-      </a>
+      <a class="bilan" href="sms:+33687612469?&amp;body=Bonjour%20Hugo%2C%20je%20voudrais%20r%C3%A9server%20mon%20bilan%20gratuit"><b>RÉSERVER MON BILAN GRATUIT</b><small>10-15 min · offert</small></a>
+      <div class="contacts">
+        <a class="contact" href="tel:+33687612469" aria-label="Appeler Hugo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>APPEL</span></a>
+        <a class="contact" href="sms:+33687612469?&amp;body=Bonjour%20Hugo%2C%20je%20voudrais%20r%C3%A9server%20mon%20bilan%20gratuit" aria-label="Envoyer un SMS à Hugo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>SMS</span></a>
+        <a class="contact" href="https://wa.me/33687612469?text=Bonjour%20Hugo%2C%20je%20voudrais%20r%C3%A9server%20mon%20bilan%20gratuit" aria-label="Écrire à Hugo sur WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4.5A8 8 0 1 1 8.5 18.5z"/><path d="M9 10c0 3 2 5 5 5"/></svg><span>WHATSAPP</span></a>
+        <a class="contact" href="mailto:hscoach78@gmail.com?subject=Bilan%20gratuit" aria-label="Envoyer un e-mail à Hugo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>E-MAIL</span></a>
+      </div>
     </section>
 
     <div class="divider"></div>
